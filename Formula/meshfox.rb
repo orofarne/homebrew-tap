@@ -1,30 +1,30 @@
 class Meshfox < Formula
   desc "Markdown canvas with executable code blocks, terminal and web interfaces"
   homepage "https://meshfox.orofarne.net/"
-  version "0.41.0"
+  version "0.41.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/orofarne/meshfox/releases/download/v0.41.0/meshfox-aarch64-apple-darwin.tar.gz"
-      sha256 "0cd91517fd2dbd55618e4d3df3c63acce7caf49e7d8d6e5df6aca90afdd717d7"
+      url "https://github.com/orofarne/meshfox/releases/download/v0.41.1/meshfox-aarch64-apple-darwin.tar.gz"
+      sha256 "31aa8a0fb1d495e92e3438ddbd11f3a3ef08340f9255df88fe4d6611d43c9e71"
     end
 
     on_intel do
-      url "https://github.com/orofarne/meshfox/releases/download/v0.41.0/meshfox-x86_64-apple-darwin.tar.gz"
-      sha256 "541ae88cdbc7da13dbc9790016ac336bb76281106c05d8939122e2f418db5167"
+      url "https://github.com/orofarne/meshfox/releases/download/v0.41.1/meshfox-x86_64-apple-darwin.tar.gz"
+      sha256 "1f41b2e7a9548ea69e4f667fe05c268a116e7b563215ed2341af731ffd562b5d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/orofarne/meshfox/releases/download/v0.41.0/meshfox-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d6bd1f1543377599846716ff39ed51bb807505fea2733e6a6416414cd5a32166"
+      url "https://github.com/orofarne/meshfox/releases/download/v0.41.1/meshfox-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a52a92f0e2fa2d6784f2ff395eb6a3f832ac4290a560f8a6140328eb4eaf8645"
     end
 
     on_intel do
-      url "https://github.com/orofarne/meshfox/releases/download/v0.41.0/meshfox-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "900287f2ab5829bb53e9f3ce0f7eb2ba9ef8c2209b7043ceab78d8a6e5562770"
+      url "https://github.com/orofarne/meshfox/releases/download/v0.41.1/meshfox-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7bb4087c54f63c070c7d91e322e3cf84ea6c959a693e96034fb800ca28959537"
     end
   end
 
